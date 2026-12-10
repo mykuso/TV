@@ -15,24 +15,72 @@ CCTV13,http://222.223.41.27:8888/hls/13/index.m3u8
 CCTV14,http://222.223.41.27:8888/hls/14/index.m3u8
 CCTV15,http://222.223.41.27:8888/hls/15/index.m3u8
 
-极速港台,#genre#
-翡翠台,http://cc.123.rr.kg/163189/fct
-无线新闻台,http://cc.123.rr.kg/163189/wxxwt
-无线新闻台,https://cdn6.cc.cd/163189/wxxwt
-无线新闻台,https://cdn6.cc.cd/163189/wxxw
+广东频道,#genre#
+广东珠江,http://8.137.121.66:20241/639731952
+广东珠江,http://218.13.138.139:59901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+广东影视,http://8.137.121.66:20241/614961829
+广东影视,http://218.13.138.139:59901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+大湾区卫视,http://mg.cttv.vip/migu.php?pid=608917627
+大湾区卫视,http://167.88.62.43:64011/0.ts
+广东新闻,http://120.198.84.146:9901/tsfile/live/1013_1.m3u8
+广东民生,http://112.92.129.96:9898/hls/3/index.m3u8
+广东体育,http://218.13.138.139:59901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+广东少儿,http://120.198.86.186:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
+广东经济科教,http://120.198.86.186:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+
+
+香港频道,#genre#
+翡翠台1,http://cc.123.rr.kg/163189/fct
+翡翠台2,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+翡翠台3,http://211.97.63.3:3443/hls/541/index.m3u8
+翡翠台4,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+TVB Plus 1,https://cc.123.rr.kg/163189/tvbp
+TVB Plus 2,http://167.88.62.43:64012/0.ts
+无线新闻台1,http://cc.123.rr.kg/163189/wxxwt
+无线新闻台2,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+HOY TV,https://cc.123.rr.kg/163189/hoy
+凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
+凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
+凤凰资讯480p,http://ccav.zone.id/php/fh.php?id=1
+凤凰中文480p,http://ccav.zone.id/php/fh.php?id=2
+凤凰香港480p,http://ccav.zone.id/php/fh.php?id=3
+
+极速港台,#genre#,DE=3
+凤凰中文,https://cc.123.rr.kg/163189/fhzw
+翡翠台,https://cc.123.rr.kg/163189/fct
+无线新闻台,https://cc.123.rr.kg/163189/wxxwt
+无线新闻台,https://cc.123.rr.kg/163189/wxxw
+HOY TV,https://cc.123.rr.kg/163189/hoy
+CCTV1港澳版,https://cc.123.rr.kg/163189/cctv1
+澳视澳门,https://cc.123.rr.kg/163189/asam
+澳视卫星,https://cc.123.rr.kg/163189/as
+澳门体育,https://cc.123.rr.kg/163189/amty
+澳门综艺,https://cc.123.rr.kg/163189/amzy
+澳门莲花,https://cc.123.rr.kg/163189/amlh
+重温经典,https://cc.123.rr.kg/163189/cwjd
+凤凰资讯,https://cc.123.rr.kg/163189/fhzx
+凤凰香港,https://cc.123.rr.kg/163189/fhhk
+TVB1,https://cc.123.rr.kg/163189/tvb1
+TVBJ1,https://cc.123.rr.kg/163189/j1
+翡翠剧集台,https://cc.123.rr.kg/163189/tvbd
+八度空间,https://cc.123.rr.kg/163189/8tv
+CH5,https://cc.123.rr.kg/163189/ch5
+CH8,https://cc.123.rr.kg/163189/ch8
+CHU,https://cc.123.rr.kg/163189/chu
+华丽翡翠台,https://cc.123.rr.kg/163189/hlfct
+TVB亚洲武侠,https://cc.123.rr.kg/163189/yzwx
+TVB娱乐新闻台,https://cc.123.rr.kg/163189/ylxw
+TVB星河,https://cc.123.rr.kg/163189/tvbxh
+华丽翡翠台(硬字幕),https://cc.123.rr.kg/163189/jade
+翡翠台4K(字幕),https://cdn3.indevs.in/stream/tvb/fct4k/
 凤凰中文,https://cdn6.cc.cd/163189/fhzw
-凤凰资讯,https://cdn6.cc.cd/163189/fhzx
-凤凰香港,https://cdn6.cc.cd/163189/fhhk
 翡翠台,https://cdn6.cc.cd/163189/fct
 翡翠台(字幕),https://cdn3.indevs.in/stream/tvb/fct/
-翡翠台4K(字幕),https://cdn3.indevs.in/stream/tvb/fct4k/
 明珠台(字幕),https://cdn3.indevs.in/stream/tvb/mzt/
+无线新闻台,https://cdn6.cc.cd/163189/wxxwt
+无线新闻台,https://cdn6.cc.cd/163189/wxxw
 TVB Plus(字幕),https://cdn3.indevs.in/stream/tvb/tvbp/
-翡翠台(WebVTT字幕),https://10.fast.hidns.vip/163189/fct/
-明珠台(WebVTT字幕),https://10.fast.hidns.vip/163189/mzt/
-TVB Plus(WebVTT字幕),https://10.fast.hidns.vip/163189/tvbp/
-黄金华剧台(WebVTT字幕),https://10.fast.hidns.vip/163189/hjhjt/
-HOY TV,https://cc.123.rr.kg/163189/hoy
 HOY TV,https://cdn6.cc.cd/163189/hoy
 HOY TV,https://fast.hidns.vip/163189/hoy
 HOY资讯台,https://fast.hidns.vip/163189/hoy78
@@ -50,6 +98,8 @@ CCTV13,https://10.fast.hidns.vip/163189/cctv13/
 澳门综艺,https://cdn6.cc.cd/163189/amzy
 澳门莲花,https://cdn6.cc.cd/163189/amlh
 重温经典,https://cdn6.cc.cd/163189/cwjd
+凤凰资讯,https://cdn6.cc.cd/163189/fhzx
+凤凰香港,https://cdn6.cc.cd/163189/fhhk
 TVB1,https://cdn6.cc.cd/163189/tvb1
 TVBJ1,https://cdn6.cc.cd/163189/j1
 翡翠剧集台,https://cdn6.cc.cd/163189/tvbd
@@ -66,13 +116,10 @@ CHU,https://cdn6.cc.cd/163189/chu
 龙华戏剧,https://8.fast.hidns.vip/163189/lhxj
 龙华洋片,https://8.fast.hidns.vip/163189/lhyp
 龙华卡通,https://8.fast.hidns.vip/163189/lhkt
-金光布袋戏,https://cdn3.indevs.in/stream/live/jgbdx/
 华丽翡翠台,https://cdn6.cc.cd/163189/hlfct
 TVB亚洲武侠,https://cdn6.cc.cd/163189/yzwx
 TVB娱乐新闻台,https://cdn6.cc.cd/163189/ylxw
 TVB星河,https://cdn6.cc.cd/163189/tvbxh
-海峡卫视,https://10.fast.hidns.vip/163189/hxws/
-海峡卫视,https://168.sryze.cc/163189/hxws
 TVB星河,https://10.fast.hidns.vip/163189/xinghe/
 天映新加坡,https://10.fast.hidns.vip/163189/typd/
 天映经典,https://10.fast.hidns.vip/163189/ccm/
@@ -88,11 +135,28 @@ Astro欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 天映经典,https://cdn3.indevs.in/stream/live/ccm/
 TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
 千禧经典台,https://cdn3.indevs.in/stream/live/tvbc/
+翡翠台(WebVTT字幕),https://10.fast.hidns.vip/163189/fct/
+明珠台(WebVTT字幕),https://10.fast.hidns.vip/163189/mzt/
+TVB Plus(WebVTT字幕),https://10.fast.hidns.vip/163189/tvbp/
+黄金华剧台(WebVTT字幕),https://10.fast.hidns.vip/163189/hjhjt/
 重温经典,https://168.sryze.cc/163189/cwjd
 广州综合,https://168.sryze.cc/163189/gzzh
 广州新闻,https://168.sryze.cc/163189/gzxw
 广州南国都市,https://cdn15.163189.xyz/163189/ngds
 五星体育,https://cdn15.163189.xyz/163189/wxty
+采昌影剧台,https://cdn12.178.indevs.in/163189/ccyj
+靖天映画,https://cdn12.178.indevs.in/163189/jtyh
+靖天戏剧台,https://cdn12.178.indevs.in/163189/jtxj
+靖天电影台,https://cdn12.178.indevs.in/163189/jtdy
+靖洋戏剧台,https://cdn12.178.indevs.in/163189/jyxj
+影迷数位电影台,https://cdn12.178.indevs.in/163189/ymswdyt
+amc电影台,https://cdn12.178.indevs.in/163189/amc
+CinemaWorld,https://cdn12.178.indevs.in/163189/cinemaworld
+My Cinema Europe,https://cdn12.178.indevs.in/163189/mce
+经典电影台,https://cdn12.178.indevs.in/163189/jddyt
+CMusic,https://cdn12.178.indevs.in/163189/cmusic
+DreamWorks梦工厂动画,https://cdn12.178.indevs.in/163189/dreamworks
+精选动漫台,https://cdn12.178.indevs.in/163189/jxdmt
 TVB Plus,https://smt.1678520.xyz/163189/tvbp
 纬来电影台,https://smt.1678520.xyz/163189/wldy
 纬来戏剧台,https://smt.1678520.xyz/163189/wlxj
@@ -102,102 +166,7 @@ TVB Plus,https://smt.1678520.xyz/163189/tvbp
 东森戏剧,https://smt.1678520.xyz/163189/dsxj
 东森洋片,https://smt.1678520.xyz/163189/dsyp
 
-极速港台2,#genre#
-翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
-翡翠台,http://gd.wsd.gd.cn:1698/hls/92/index.m3u8
-翡翠台,http://211.97.63.3:3443/hls/541/index.m3u8
-翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-无线新闻台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
-凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
-凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
-凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
-凤凰资讯480p,http://ccav.zone.id/php/fh.php?id=1
-凤凰中文480p,http://ccav.zone.id/php/fh.php?id=2
-凤凰香港480p,http://ccav.zone.id/php/fh.php?id=3
-TVB Plus,http://167.88.62.43:64012/0.ts
-NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
-TVB翡翠台,http://iptv.4666888.xyz/iptv2A.php?id=24
-TVB无线(台湾),http://iptv.4666888.xyz/iptv2A.php?id=28
-TVB明珠,http://iptv.4666888.xyz/iptv2A.php?id=29
-TVB生活,http://iptv.4666888.xyz/iptv2A.php?id=11
-TVBJ1,http://iptv.4666888.xyz/iptv2A.php?id=26
-TVB1,http://iptv.4666888.xyz/iptv2A.php?id=25
-千禧经典,http://iptv.4666888.xyz/iptv2A.php?id=22
-HOY77,http://iptv.4666888.xyz/iptv2A.php?id=35
-TVB-星河,http://iptv.4666888.xyz/iptv2A.php?id=31
-TVB-金曲,http://iptv.4666888.xyz/iptv2A.php?id=17
-RTHK31,http://iptv.4666888.xyz/iptv2A.php?id=23
-TVB无线剧集,http://iptv.4666888.xyz/iptv2A.php?id=33
-凤凰香港,http://iptv.4666888.xyz/iptv2A.php?id=19
-中国电影,http://iptv.4666888.xyz/iptv2A.php?id=18
-创世电视,http://iptv.4666888.xyz/iptv2A.php?id=20
-TVBS新闻,http://iptv.4666888.xyz/iptv2A.php?id=43
-民视,http://iptv.4666888.xyz/iptv2A.php?id=54
-东森新闻,http://iptv.4666888.xyz/iptv2A.php?id=37
-东森财经,http://iptv.4666888.xyz/iptv2A.php?id=42
-东森电影,http://iptv.4666888.xyz/iptv2A.php?id=55
-MOMO亲子,http://iptv.4666888.xyz/iptv2A.php?id=39
-MCE电影,http://iptv.4666888.xyz/iptv2A.php?id=40
-经典财经,http://iptv.4666888.xyz/iptv2A.php?id=41
-华视TV,http://iptv.4666888.xyz/iptv2A.php?id=44
-八大空间,http://iptv.4666888.xyz/iptv2A.php?id=45
-TV5MONDE,http://iptv.4666888.xyz/iptv2A.php?id=46
-幸福空间居家,http://iptv.4666888.xyz/iptv2A.php?id=47
-满汉大餐,http://iptv.4666888.xyz/iptv2A.php?id=48
-时尚运动X,http://iptv.4666888.xyz/iptv2A.php?id=49
-GINX Esports TV,http://iptv.4666888.xyz/iptv2A.php?id=50
-Bloomberg TV,http://iptv.4666888.xyz/iptv2A.php?id=51
-爱尔达,http://iptv.4666888.xyz/iptv2A.php?id=52
-龙华电影,http://iptv.4666888.xyz/iptv2A.php?id=56
-龙华洋片,http://iptv.4666888.xyz/iptv2A.php?id=57
-ELTV生活英语,http://iptv.4666888.xyz/iptv2A.php?id=58
-香港C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/index.m3u8
-香港32台,https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/stream2/streamPlaylist.m3u8
-香港33台,https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream03/streamPlaylist.m3u8
-香港34台,https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream02/streamPlaylist.m3u8
-香港35台,https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/streamPlaylist.m3u8
-TVB星河3,http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
-亚洲武侠,http://php.jdshipin.com/TVOD/iptv.php?id=yzwx
-娱乐新闻,http://v2hcdn.jdshipin.com/enew/enew.stream/chunklist_w103.m3u8
-TVBJ1,https://bcovlive-a.akamaihd.net/e360e3f9895c4fae99b133ec8dc20f01/us-west-2/5324042807001/4a3bca5b047b4564b18bb12dfa26ba62/playlist_ssaiM.m3u8
 
-
-香港经典,#genre#
-千禧经典,http://iptv.4666888.xyz/iptv2A.php?id=22
-TVB黃金華劇,http://iptv.4666888.xyz/iptv2A.php?id=24
-TVB翡翠(馬來),http://iptv.4666888.xyz/iptv2A.php?id=28
-TVB明珠,http://iptv.4666888.xyz/iptv2A.php?id=29
-TVB生活,http://iptv.4666888.xyz/iptv2A.php?id=11
-TVBJ1,http://iptv.4666888.xyz/iptv2A.php?id=26
-TVB1,http://iptv.4666888.xyz/iptv2A.php?id=25
-千禧經典,http://iptv.4666888.xyz/iptv2A.php?id=22
-HOY77,http://iptv.4666888.xyz/iptv2A.php?id=35
-TVB-獎門人,http://iptv.4666888.xyz/iptv2A.php?id=31
-TVB-金曲,http://iptv.4666888.xyz/iptv2A.php?id=17
-RTHK31,http://iptv.4666888.xyz/iptv2A.php?id=23
-TVB翡翠劇集,http://iptv.4666888.xyz/iptv2A.php?id=33
-澳視澳門,http://iptv.4666888.xyz/iptv2A.php?id=19
-中國電影,http://iptv.4666888.xyz/iptv2A.php?id=18
-创世电视,http://iptv.4666888.xyz/iptv2A.php?id=20
-TVBS新聞,http://iptv.4666888.xyz/iptv2A.php?id=43
-民視,http://iptv.4666888.xyz/iptv2A.php?id=54
-靖天歡樂,http://iptv.4666888.xyz/iptv2A.php?id=37
-靖天卡通,http://iptv.4666888.xyz/iptv2A.php?id=42
-靖天电影,http://iptv.4666888.xyz/iptv2A.php?id=55
-MOMO親子,http://iptv.4666888.xyz/iptv2A.php?id=39
-MCE電影,http://iptv.4666888.xyz/iptv2A.php?id=40
-經典卡通,http://iptv.4666888.xyz/iptv2A.php?id=41
-車迷TV,http://iptv.4666888.xyz/iptv2A.php?id=44
-TV5MONDE,http://iptv.4666888.xyz/iptv2A.php?id=46
-幸福空間居家,http://iptv.4666888.xyz/iptv2A.php?id=47
-滾動力rollor,http://iptv.4666888.xyz/iptv2A.php?id=48
-時尚運動X,http://iptv.4666888.xyz/iptv2A.php?id=49
-GINX Esports TV,http://iptv.4666888.xyz/iptv2A.php?id=50
-Bloomberg TV,http://iptv.4666888.xyz/iptv2A.php?id=51
-愛奇藝,http://iptv.4666888.xyz/iptv2A.php?id=52
-龍華電影,http://iptv.4666888.xyz/iptv2A.php?id=56
-龍華洋片,http://iptv.4666888.xyz/iptv2A.php?id=57
-ELTV生活英語,http://iptv.4666888.xyz/iptv2A.php?id=58
 
 
 广东电信(内网),#genre#
@@ -584,31 +553,33 @@ Beyond精选40首(3小时),https://txmov2.a.kwimgs.com/upic/2024/01/24/14/BMjAyN
 CHC家庭影院,http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
 CHC动作电影,http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
 CHC影迷电影,http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
-周星星粤语电影,http://nn.7x9d.cn/xz/虎牙.php?id=11336587
-历年贺岁档,http://nn.7x9d.cn/xz/虎牙.php?id=11601986
-林正英系列,http://107.150.60.122/live/lblzy.m3u8
-超级英雄电影,http://nn.7x9d.cn/xz/虎牙.php?id=11352950
-敢死队,http://nn.7x9d.cn/xz/虎牙.php?id=23864973
-哥斯拉,http://nn.7x9d.cn/xz/虎牙.php?id=29982674
-小鬼当家系列,http://nn.7x9d.cn/xz/虎牙.php?id=20985772
-怪兽x异形,http://nn.7x9d.cn/xz/虎牙.php?id=21059577
-异形VS铁血战士,http://nn.7x9d.cn/xz/虎牙.php?id=11602047
-恺撒 金刚 哥斯拉,http://nn.7x9d.cn/xz/虎牙.php?id=11601965
-狄仁杰系列,http://nn.7x9d.cn/xz/虎牙.php?id=30080229
-国内外电影,http://nn.7x9d.cn/xz/虎牙.php?id=30080188
-经典美剧,http://nn.7x9d.cn/xz/虎牙.php?id=11352965
-巨石强森系列,http://nn.7x9d.cn/xz/虎牙.php?id=21059581
-刑事侦缉档案,http://nn.7x9d.cn/xz/虎牙.php?id=23358441
-DC宇宙,http://nn.7x9d.cn/xz/虎牙.php?id=11342428
-鬼吹灯系列,http://nn.7x9d.cn/xz/虎牙.php?id=11602075
-摸金校尉造访龙岭,http://nn.7x9d.cn/xz/虎牙.php?id=29465863
-南派三叔系列,http://nn.7x9d.cn/xz/虎牙.php?id=11342415
-鬼吹灯系列云南虫谷,http://nn.7x9d.cn/xz/虎牙.php?id=11352898
-喜剧专场,http://nn.7x9d.cn/xz/虎牙.php?id=11352894
-成龙电影,http://nn.7x9d.cn/xz/虎牙.php?id=11342386
-洪金宝电影,http://nn.7x9d.cn/xz/虎牙.php?id=11279251
-刘德华电影,http://nn.7x9d.cn/xz/虎牙.php?id=11342424
-古天乐电影,http://nn.7x9d.cn/xz/虎牙.php?id=29982675
-甄子丹电影,http://nn.7x9d.cn/xz/虎牙.php?id=11352935
-吴镇宇电影,http://nn.7x9d.cn/xz/虎牙.php?id=23865096
-陆小凤系列,http://nn.7x9d.cn/xz/虎牙.php?id=11342427
+
+周星星粤语电影,http://footyun.top:35455/huya/11336587
+火影忍者,http://footyun.top:35455/huya/29465866
+海贼王,http://footyun.top:35455/huya/29982634
+超级英雄电影,http://footyun.top:35455/huya/11352950
+敢死队,http://footyun.top:35455/huya/23864973
+哥斯拉,http://footyun.top:35455/huya/29982674
+小鬼当家系列,http://footyun.top:35455/huya/20985772
+怪兽x异形,http://footyun.top:35455/huya/21059577
+异形VS铁血战士,http://footyun.top:35455/huya/11602047
+恺撒 金刚 哥斯拉,http://footyun.top:35455/huya/11601965
+狄仁杰系列,http://footyun.top:35455/huya/30080229
+国内外电影,http://footyun.top:35455/huya/30080188
+经典美剧,http://footyun.top:35455/huya/11352965
+巨石强森系列,http://footyun.top:35455/huya/21059581
+刑事侦缉档案,http://footyun.top:35455/huya/23358441
+DC宇宙,http://footyun.top:35455/huya/11342428
+南派三叔系列,http://footyun.top:35455/huya/11342415
+鬼吹灯之精绝古城,http://footyun.top:35455/huya/11352871
+鬼吹灯之怒晴湘西,http://footyun.top:35455/huya/11602075
+鬼吹灯之龙岭迷窟,http://footyun.top:35455/huya/29465863
+鬼吹灯之云南虫谷,http://footyun.top:35455/huya/11352898
+喜剧专场,http://footyun.top:35455/huya/11352894
+成龙电影,http://footyun.top:35455/huya/11342386
+洪金宝电影,http://footyun.top:35455/huya/11279251
+刘德华电影,http://footyun.top:35455/huya/11342424
+古天乐电影,http://footyun.top:35455/huya/29982675
+甄子丹电影,http://footyun.top:35455/huya/11352935
+吴镇宇电影,http://footyun.top:35455/huya/23865096
+陆小凤系列,http://footyun.top:35455/huya/11342427
